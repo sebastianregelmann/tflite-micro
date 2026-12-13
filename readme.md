@@ -29,6 +29,6 @@ The library will be build once every week with the following naming convention: 
 Apache License Version 2.0
 
 # Version
-The current version of the library is a build from the official [tflite-micro](https://github.com/tensorflow/tflite-micro) repository using [this commit](https://github.com/tensorflow/tflite-micro/commit/c30ea54c20a5ca2c0ac5d43280c61ceef78e7fb0)
+The current version of the library is a build from the official [tflite-micro](https://github.com/tensorflow/tflite-micro) repository using [this commit](https://github.com/tensorflow/tflite-micro/commit/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1)
 
 A version history with all versions is visible [here](version_history.md).

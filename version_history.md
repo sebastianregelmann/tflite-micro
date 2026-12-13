@@ -14,3 +14,4 @@
 |1.26.47|https://github.com/tensorflow/tflite-micro/commit/38a8f0f87302817ddfa99e6a995c7b71ef7118fe|
 |1.26.48|https://github.com/tensorflow/tflite-micro/commit/8efacb0447638d7a29bae947526d27535a4bd1e2|
 |1.26.49|https://github.com/tensorflow/tflite-micro/commit/c30ea54c20a5ca2c0ac5d43280c61ceef78e7fb0|
+|1.26.50|https://github.com/tensorflow/tflite-micro/commit/dfa2fe57c3cb6bb3460dac5e3d001176349ae8f1|
